@@ -1,0 +1,7 @@
+config.json
+*.log
+*.pid
+node_modules/
+app.asar
+*.orig
+.DS_Store

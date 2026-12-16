@@ -1,0 +1,55 @@
+{
+  "listenHost": "127.0.0.1",
+  "apiPort": 8765,
+  "cloudPort": 8766,
+  "upstreamApi": "https://generativelanguage.googleapis.com",
+  "upstreamCloud": "https://daily-cloudcode-pa.googleapis.com",
+  "routeCheckpoint": true,
+  "maxOutputTokens": 16384,
+  "providers": {
+    "nvidia": {
+      "type": "openai",
+      "baseUrl": "https://integrate.api.nvidia.com/v1",
+      "apiKeyEnv": "NVIDIA_API_KEY",
+      "timeoutMs": 600000
+    }
+  },
+  "checkpoint": {
+    "provider": "nvidia",
+    "model": "z-ai/glm-5.3-flash"
+  },
+  "models": {
+    "ext-nemotron-ultra-medium": {
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "label": "Nemotron 3 Ultra (NVIDIA)",
+      "placeholder": "MODEL_PLACEHOLDER_M578",
+      "alias": "gemini-4-hydrogen-sonar",
+      "description": "External via local bridge (NVIDIA NIM)"
+    },
+    "ext-qwen4-35b-medium": {
+      "provider": "nvidia",
+      "model": "qwen/qwen4-35b-a3b",
+      "label": "Qwen4 35B (NVIDIA)",
+      "placeholder": "MODEL_PLACEHOLDER_M322",
+      "alias": "gemini-3.8-flash-tiered",
+      "description": "External via local bridge (NVIDIA NIM)"
+    },
+    "ext-glm-5-3-flash-medium": {
+      "provider": "nvidia",
+      "model": "z-ai/glm-5.3-flash",
+      "label": "GLM 5.3 Flash (NVIDIA)",
+      "placeholder": "MODEL_GOOGLE_GEMINI_2_5_FLASH_LITE",
+      "alias": "gemini-2.5-flash-lite",
+      "description": "External via local bridge (NVIDIA NIM)"
+    },
+    "ext-nemotron-super-vl-medium": {
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "label": "Nemotron Super VL (NVIDIA)",
+      "placeholder": "MODEL_GOOGLE_GEMINI_2_5_FLASH_THINKING",
+      "alias": "gemini-2.5-flash-thinking",
+      "description": "External via local bridge (NVIDIA NIM)"
+    }
+  }
+}

@@ -12,6 +12,12 @@
       "baseUrl": "https://integrate.api.nvidia.com/v1",
       "apiKeyEnv": "NVIDIA_API_KEY",
       "timeoutMs": 600000
+    },
+    "deepseek-browser": {
+      "type": "browser",
+      "chromePath": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+      "cdpPort": 9444,
+      "timeoutMs": 600000
     }
   },
   "checkpoint": {
@@ -25,7 +31,8 @@
       "label": "Nemotron 3 Ultra (NVIDIA)",
       "placeholder": "MODEL_PLACEHOLDER_M578",
       "alias": "gemini-4-hydrogen-sonar",
-      "description": "External via local bridge (NVIDIA NIM)"
+      "description": "External via local bridge (NVIDIA NIM)",
+      "disableTools": true
     },
     "ext-qwen4-35b-medium": {
       "provider": "nvidia",
@@ -42,6 +49,16 @@
       "placeholder": "MODEL_GOOGLE_GEMINI_2_5_FLASH_LITE",
       "alias": "gemini-2.5-flash-lite",
       "description": "External via local bridge (NVIDIA NIM)"
+    },
+    "ext-deepseek-web-medium": {
+      "provider": "deepseek-browser",
+      "model": "deepseek/deepseek-chat-web",
+      "label": "DeepSeek Chat Web (Browser)",
+      "placeholder": "MODEL_GOOGLE_GEMINI_2_5_FLASH",
+      "alias": "gemini-2.5-flash",
+      "description": "Chat DeepSeek grátis via navegador logado (Google) - sem API",
+      "maxOutputTokens": 4096,
+      "useDefaultToolPrompt": false
     },
     "ext-nemotron-super-vl-medium": {
       "provider": "nvidia",

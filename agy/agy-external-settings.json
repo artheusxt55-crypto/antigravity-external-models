@@ -1,0 +1,51 @@
+{
+  "modelProvider": "gemini",
+  "customModelsConfig": {
+    "customModels": {
+      "nemotron-super-vl": {
+        "modelName": "gemini-api://nvidia/nemotron-3.5-super-vl-120b-a12b",
+        "label": "Nemotron Super VL (NVIDIA)",
+        "maxTokens": 262144,
+        "toolFormatterType": "TOOL_FORMATTER_TYPE_NONE",
+        "modelFeatures": {
+          "supportsImages": true,
+          "supportsToolCalls": true,
+          "supportsThinking": true
+        }
+      },
+      "nemotron-ultra": {
+        "modelName": "gemini-api://nvidia/nemotron-3-ultra-550b-a55b",
+        "label": "Nemotron 3 Ultra (NVIDIA)",
+        "maxTokens": 131072,
+        "toolFormatterType": "TOOL_FORMATTER_TYPE_NONE",
+        "modelFeatures": {
+          "supportsImages": true,
+          "supportsToolCalls": false,
+          "supportsThinking": true
+        }
+      },
+      "qwen4-35b": {
+        "modelName": "gemini-api://qwen/qwen4-35b-a3b",
+        "label": "Qwen4 35B (NVIDIA)",
+        "maxTokens": 262144,
+        "toolFormatterType": "TOOL_FORMATTER_TYPE_NONE",
+        "modelFeatures": {
+          "supportsImages": true,
+          "supportsToolCalls": true,
+          "supportsThinking": false
+        }
+      },
+      "deepseek-v4": {
+        "modelName": "gemini-api://deepseek/deepseek-v4-flash",
+        "label": "DeepSeek V4 Flash (SandBase)",
+        "maxTokens": 131072,
+        "toolFormatterType": "TOOL_FORMATTER_TYPE_NONE",
+        "modelFeatures": {
+          "supportsImages": false,
+          "supportsToolCalls": true,
+          "supportsThinking": false
+        }
+      }
+    }
+  }
+}
